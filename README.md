@@ -187,9 +187,9 @@ The project is mainly about learning, experimenting, and building something from
 
 ---
 
-## 🔄 Version 1.1.8
+## 🔄 Version 1.1.10
 
-**Ramen Client 1.1.8** represents the current development version of the project.
+**Ramen Client 1.1.10** represents the current development version of the project.
 
 Major systems currently included in the project include:
 
